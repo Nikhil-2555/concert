@@ -1,1 +1,15 @@
-{"name":"concert-seat-booking","private":true,"scripts":{"install:all":"npm --prefix backend install && npm --prefix frontend install","dev":"concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"","test":"npm --prefix backend test"},"devDependencies":{"concurrently":"^9.1.2"}}
+{
+  "name": "concert-seat-booking",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "test": "npm --prefix backend test",
+    "format": "prettier --write \"**/*.{js,jsx,json,css,md,html}\"",
+    "format:check": "prettier --check \"**/*.{js,jsx,json,css,md,html}\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "prettier": "^3.10.2"
+  }
+}

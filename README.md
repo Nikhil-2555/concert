@@ -22,14 +22,14 @@ The frontend creates a demo user automatically. It is intentionally simple so th
 
 ## API
 
-| Endpoint | Purpose |
-| --- | --- |
-| `GET /api/concerts` | Concert list |
-| `GET /api/concerts/:id/seats` | Seat inventory |
-| `POST /api/seats/:id/hold` | Atomically hold an available/expired seat |
-| `POST /api/seats/:id/release` | Release caller's hold |
-| `POST /api/payments/simulate` | Confirm active caller-owned hold after simulation |
-| `GET /api/bookings/user/:userId` | Caller booking history |
+| Endpoint                         | Purpose                                           |
+| -------------------------------- | ------------------------------------------------- |
+| `GET /api/concerts`              | Concert list                                      |
+| `GET /api/concerts/:id/seats`    | Seat inventory                                    |
+| `POST /api/seats/:id/hold`       | Atomically hold an available/expired seat         |
+| `POST /api/seats/:id/release`    | Release caller's hold                             |
+| `POST /api/payments/simulate`    | Confirm active caller-owned hold after simulation |
+| `GET /api/bookings/user/:userId` | Caller booking history                            |
 
 Authenticated endpoints expect `Authorization: Bearer <token>`. `POST /api/auth/demo` returns a local demo token.
 
